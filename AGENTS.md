@@ -15,6 +15,7 @@ Default behavior:
 - Do not add new CI unless explicitly requested.
 - Do not broaden README or public support claims without conformance ledger rows, tests, and evidence.
 - Treat `_spec/rusty_bacnet_compliance_specs_v1/` as the active compliance work plan and `_spec/2020_ASHRAE_Standard-135-BACnet-Data-Communication-Protocol.pdf` as the local Standard 135-2020 reference.
+- Hard constraint: BACnetPriorityValue primitive NULL, REAL, ENUMERATED, and Unsigned CHOICE alternatives must use application tags; context tags are reserved only for explicitly constructed alternatives.
 
 Recommended skills:
 
